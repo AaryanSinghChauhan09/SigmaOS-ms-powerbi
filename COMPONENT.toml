@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-ms-powerbi"
+version = "0.1.0"
+category = "data-science"
+description = "MS PowerBI semantic model and report bridge for SigmaOS"
