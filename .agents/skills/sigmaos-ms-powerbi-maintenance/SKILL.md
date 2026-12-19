@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ms-powerbi-maintenance
-description: Maintain SigmaOS-ms-powerbi (system): MS PowerBI semantic model and report bridge for SigmaOS
+description: "Maintain SigmaOS-ms-powerbi (system): MS PowerBI semantic model and report bridge for SigmaOS"
 ---
 
 # SigmaOS-ms-powerbi Maintenance & Parity Skill
