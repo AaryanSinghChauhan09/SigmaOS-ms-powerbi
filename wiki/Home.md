@@ -4,7 +4,7 @@ MS PowerBI semantic model and report bridge for SigmaOS
 
 ## Overview
 
-`SigmaOS-ms-powerbi` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ms-powerbi` — MS PowerBI semantic model and report bridge for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
