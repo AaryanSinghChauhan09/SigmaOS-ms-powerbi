@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-ms-powerbi"
 version = "0.1.0"
-category = "data-science"
+category = "Data Engineering"
 description = "MS PowerBI semantic model and report bridge for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
